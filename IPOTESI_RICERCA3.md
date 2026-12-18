@@ -32,6 +32,31 @@ applicate così come sono.
   per i dividendi, se disponibili. La fonte usata per ogni mercato viene scritta nei risultati.
 - **Fine del periodo:** 30/11/2026 (le ultime osservazioni servono 21 giorni di Borsa dopo).
 
+## Modifica del 18/12/2026, prima di scaricare i prezzi e prima dell'analisi
+
+Decisa solo per la disponibilità dei dati: nessun risultato è stato calcolato o guardato.
+
+- **Stooq** chiede di risolvere una verifica anti-bot in JavaScript: non la si aggira, quindi Stooq
+  non si usa. Restano i prezzi di **FRED**.
+- **Mercati analizzati (3):**
+
+  | mercato | IV (FRED) | prezzo (FRED) | note |
+  |---|---|---|---|
+  | Nasdaq 100 | `VXNCLS` (dal 2001) | `NASDAQ100` (indice, dal 1986) | completo |
+  | S&P 500 | `VIXCLS` | `SP500` (indice) | FRED ha l'indice solo dal 19/12/2016: si usano solo gli anni da allora |
+  | Petrolio | `OVXCLS` (dal 2007) | `DCOILWTICO` (WTI spot) | approssimazione: OVX usa le opzioni dell'ETF USO, che segue i futures |
+
+- **Esclusi** per mancanza di prezzi su FRED: Russell 2000 (RVX), oro (GVZ), mercati emergenti (VXEEM).
+- **Soglia minima:** 100 osservazioni mensili invece di 120, perché con i prezzi dal 12/2016
+  l'S&P 500 ne ha circa 118. La soglia di 120 era arbitraria; 100 lascia comunque circa 58
+  previsioni fuori campione per H2.
+- **Prezzi non positivi:** il 20/04/2020 il WTI spot ha chiuso a −37,63 $. Un mese la cui finestra di
+  RV futura o passata contiene un prezzo ≤ 0 viene escluso.
+- **Giorni mancanti:** FRED segna con "." i giorni senza dato; si usano solo i giorni con il prezzo.
+  L'osservazione del mese è l'ultimo giorno del mese con sia la IV sia il prezzo.
+- **Soglie con 3 mercati:** α = 0,05 / 3 per H1, H2 e H3a; H3 confermata se H3a è significativa in
+  almeno 2 mercati su 3.
+
 ## Definizioni
 
 - **Osservazioni:** una al mese, l'ultimo giorno di Borsa del mese t (finestre future non
