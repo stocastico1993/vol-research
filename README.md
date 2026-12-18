@@ -14,5 +14,7 @@ Ricerche sulla volatilità di BTC ed ETH, con ipotesi e regole fissate prima del
   - `PYTHONPATH=analisi python3 analisi/ricerca3.py` rifà l'analisi.
 - **Ricerca 4 – curva VIX/VIX3M e rotture del premio sull'S&P 500:** regole in `IPOTESI_RICERCA4.md`,
   risultati in `RISULTATI_RICERCA4.md`; `PYTHONPATH=analisi python3 analisi/ricerca4.py`.
+- **Ricerca 5 – simulazione della vendita di volatilità (S&P 500, Nasdaq 100):** regole in
+  `IPOTESI_RICERCA5.md`, risultati in `RISULTATI_RICERCA5.md`; `PYTHONPATH=analisi python3 analisi/ricerca5.py`.
 - Dati in `data/`: prezzi giornalieri Bitstamp e IV dei primi del mese da Tardis/Deribit
   (dal repository `gex-crypto`).
