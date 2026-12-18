@@ -12,7 +12,7 @@ import subprocess
 import time
 
 URL = "https://fred.stlouisfed.org/graph/fredgraph.csv?id={serie}"
-SERIE = ["VXNCLS", "NASDAQ100", "VIXCLS", "SP500", "OVXCLS", "DCOILWTICO"]
+SERIE = ["VXNCLS", "NASDAQ100", "VIXCLS", "SP500", "OVXCLS", "DCOILWTICO", "VXVCLS"]
 CARTELLA = "data/fred"
 
 
