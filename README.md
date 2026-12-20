@@ -27,5 +27,8 @@ Ricerche sulla volatilità di BTC ed ETH, con ipotesi e regole fissate prima del
 - **Ricerca 10 – funding e differenza future-spot dei perpetui crypto:** regole in `IPOTESI_RICERCA10.md`,
   risultati in `RISULTATI_RICERCA10.md`, dati scaricati con `analisi/scarica_perpetui.py` (GitHub Actions),
   analisi `python3 analisi/ricerca10.py`.
+- **Ricerca 11 – combinazione di trend, volatilità, inizio mese e VIX alto:** regole in
+  `IPOTESI_RICERCA11.md`, risultati in `RISULTATI_RICERCA11.md`, script
+  `PYTHONPATH=analisi python3 analisi/ricerca11.py`.
 - Dati in `data/`: prezzi giornalieri Bitstamp e IV dei primi del mese da Tardis/Deribit
   (dal repository `gex-crypto`).
