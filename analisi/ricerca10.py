@@ -65,7 +65,7 @@ def main():
                 f" {100 * d.r_dopo[q == k].mean():+.1f}% ({100 * (d.r_dopo[q == k] > 0).mean():.0f}%+)"
                 for k in range(5)))
             dp = d.dropna(subset=["r_prima"])
-            print(f"    correlazione (Spearman) con il mese PRECEDENTE: {dp[col].corr(dp.r_prima, method='spearman'):+.2f}")
+            print(f"    correlazione (Spearman) con il mese PRECEDENTE: {dp[col].rank().corr(dp.r_prima.rank()):+.2f}")
             if col == "base_media":
                 top = d[d[col] >= d[col].quantile(0.9)]
                 print("    mesi nel 10% piu' alto: " + ", ".join(

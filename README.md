@@ -24,5 +24,8 @@ Ricerche sulla volatilità di BTC ed ETH, con ipotesi e regole fissate prima del
   risultati in `RISULTATI_RICERCA8.md`, script `PYTHONPATH=analisi python3 analisi/ricerca8.py`.
 - **Ricerca 9 – premio di varianza ed effetto inizio/fine mese:** regole in `IPOTESI_RICERCA9.md`,
   risultati in `RISULTATI_RICERCA9.md`, script `PYTHONPATH=analisi python3 analisi/ricerca9.py`.
+- **Ricerca 10 – funding e differenza future-spot dei perpetui crypto:** regole in `IPOTESI_RICERCA10.md`,
+  risultati in `RISULTATI_RICERCA10.md`, dati scaricati con `analisi/scarica_perpetui.py` (GitHub Actions),
+  analisi `python3 analisi/ricerca10.py`.
 - Dati in `data/`: prezzi giornalieri Bitstamp e IV dei primi del mese da Tardis/Deribit
   (dal repository `gex-crypto`).

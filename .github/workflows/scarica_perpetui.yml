@@ -1,8 +1,6 @@
 name: ricerca 10 - scarica funding perpetui (Tardis)
 
 on:
-  schedule:
-    - cron: '47 */3 * * *'    # ogni 3 ore finche' mancano file; l'accesso gratuito di Tardis limita le richieste
   workflow_dispatch:           # avvio a mano dal sito
 
 permissions:
