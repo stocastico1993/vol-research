@@ -1,0 +1,28 @@
+name: ricerca 10 - scarica funding perpetui (Tardis)
+
+on:
+  schedule:
+    - cron: '47 */3 * * *'    # ogni 3 ore finche' mancano file; l'accesso gratuito di Tardis limita le richieste
+  workflow_dispatch:           # avvio a mano dal sito
+
+permissions:
+  contents: write              # serve per salvare la tabella nel repository
+
+concurrency: scarica-perpetui
+
+jobs:
+  scarica:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Scarica i prossimi file mancanti
+        run: python3 -u analisi/scarica_perpetui.py --mancanti 60
+      - name: Salva la tabella
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add data/perpetui_primi_del_mese.csv 2>/dev/null || exit 0
+          git commit -m "perpetui Tardis $(date -u +'%Y-%m-%d %H:%M')" || exit 0
+          for i in 1 2 3 4; do git pull --rebase && git push && exit 0; sleep $((i * 5)); done
+          exit 1
