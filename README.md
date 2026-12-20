@@ -22,5 +22,7 @@ Ricerche sulla volatilità di BTC ed ETH, con ipotesi e regole fissate prima del
   `RISULTATI_RICERCA7.md`, script `PYTHONPATH=analisi python3 analisi/ricerca7.py`.
 - **Ricerca 8 – trend (momentum) su indici, petrolio e crypto:** regole in `IPOTESI_RICERCA8.md`,
   risultati in `RISULTATI_RICERCA8.md`, script `PYTHONPATH=analisi python3 analisi/ricerca8.py`.
+- **Ricerca 9 – premio di varianza ed effetto inizio/fine mese:** regole in `IPOTESI_RICERCA9.md`,
+  risultati in `RISULTATI_RICERCA9.md`, script `PYTHONPATH=analisi python3 analisi/ricerca9.py`.
 - Dati in `data/`: prezzi giornalieri Bitstamp e IV dei primi del mese da Tardis/Deribit
   (dal repository `gex-crypto`).
