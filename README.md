@@ -18,5 +18,7 @@ Ricerche sulla volatilità di BTC ed ETH, con ipotesi e regole fissate prima del
   `IPOTESI_RICERCA5.md`, risultati in `RISULTATI_RICERCA5.md`; `PYTHONPATH=analisi python3 analisi/ricerca5.py`.
 - **Ricerca 6 – VIX alto e rendimenti futuri delle azioni:** regole in `IPOTESI_RICERCA6.md`, risultati in
   `RISULTATI_RICERCA6.md`; `PYTHONPATH=analisi python3 analisi/ricerca6.py`.
+- **Ricerca 7 – pattern giornalieri VIX e S&P 500:** regole in `IPOTESI_RICERCA7.md`, risultati in
+  `RISULTATI_RICERCA7.md`, script `PYTHONPATH=analisi python3 analisi/ricerca7.py`.
 - Dati in `data/`: prezzi giornalieri Bitstamp e IV dei primi del mese da Tardis/Deribit
   (dal repository `gex-crypto`).
