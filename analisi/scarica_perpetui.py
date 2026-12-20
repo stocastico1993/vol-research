@@ -40,7 +40,8 @@ def scarica(borsa, simbolo, giorno):
             with urllib.request.urlopen(req, timeout=120) as r:
                 return r.read()
         except urllib.error.HTTPError as e:
-            if e.code == 404:
+            if e.code in (400, 404):  # 400: data precedente all'inizio del contratto su Tardis
+                print(f"  {e.code}: {e.read()[:200]!r}", flush=True)
                 return None
             if e.code == 429:
                 raise Bloccato(str(e))
