@@ -77,14 +77,14 @@ def misure(contenuto):
         oi = num(riga.get("open_interest"))
         if oi is not None:
             ultimo["oi"] = oi
-    if not basi:
+    if not basi and not funding:
         return {"stato": "vuoto", "righe": n}
     return {
         "stato": "ok", "righe": n,
-        "base_media": f"{100 * sum(basi) / len(basi):.6f}",
+        "base_media": f"{100 * sum(basi) / len(basi):.6f}" if basi else "",
         "funding_medio": f"{sum(funding) / len(funding):.8f}" if funding else "",
         "funding_ultimo": f"{ultimo['funding']:.8f}" if "funding" in ultimo else "",
-        "mark_ultimo": ultimo["mark"], "indice_ultimo": ultimo["indice"],
+        "mark_ultimo": ultimo.get("mark", ""), "indice_ultimo": ultimo.get("indice", ""),
         "open_interest_ultimo": ultimo.get("oi", ""),
     }
 
