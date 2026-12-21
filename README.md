@@ -8,6 +8,7 @@ Ricerche sulla volatilità di BTC ed ETH, con ipotesi e regole fissate prima del
 - **Ricerca 2 – pendenza della curva e skew:** regole in `IPOTESI_RICERCA2.md`.
   - `python3 analisi/scarica_curva.py --mancanti 12` scarica da Tardis i prossimi mesi mancanti in
     `data/curva_primi_del_mese.csv`; il workflow `scarica_curva.yml` lo lancia ogni 6 ore.
+  - Risultati in `RISULTATI_RICERCA2.md`, analisi `python3 analisi/curva_skew.py`.
 - **Ricerca 3 – IV contro volatilità realizzata su Nasdaq 100, S&P 500 e petrolio:** regole in
   `IPOTESI_RICERCA3.md`, risultati in `RISULTATI_RICERCA3.md`.
   - `python3 analisi/scarica_fred.py` scarica le serie da FRED in `data/fred/`.
