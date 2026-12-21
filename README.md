@@ -1,5 +1,7 @@
 # vol-research
 
+Riepilogo di tutte le ricerche e di cosa abbiamo imparato: `RIEPILOGO.md`.
+
 Ricerche sulla volatilità di BTC ed ETH, con ipotesi e regole fissate prima dell'analisi.
 
 - **Ricerca 1 – IV contro volatilità realizzata:** regole in `IPOTESI.md`, risultati in `RISULTATI.md`.
