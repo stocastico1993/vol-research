@@ -30,5 +30,8 @@ Ricerche sulla volatilità di BTC ed ETH, con ipotesi e regole fissate prima del
 - **Ricerca 11 – combinazione di trend, volatilità, inizio mese e VIX alto:** regole in
   `IPOTESI_RICERCA11.md`, risultati in `RISULTATI_RICERCA11.md`, script
   `PYTHONPATH=analisi python3 analisi/ricerca11.py`.
+- **Ricerca 12 – posizioni CFTC sul future E-mini S&P 500 e VIX:** regole in `IPOTESI_RICERCA12.md`,
+  risultati in `RISULTATI_RICERCA12.md`, dati con `python3 analisi/scarica_cot.py`, analisi
+  `PYTHONPATH=analisi python3 analisi/ricerca12.py`.
 - Dati in `data/`: prezzi giornalieri Bitstamp e IV dei primi del mese da Tardis/Deribit
   (dal repository `gex-crypto`).
