@@ -1,8 +1,6 @@
 name: ricerca 2 - scarica curva e skew (Tardis)
 
 on:
-  schedule:
-    - cron: '17 */6 * * *'    # ogni 6 ore; l'accesso gratuito di Tardis blocca dopo ~20 richieste
   workflow_dispatch:           # avvio a mano dal sito
 
 permissions:
